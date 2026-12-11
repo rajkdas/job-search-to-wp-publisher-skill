@@ -1,0 +1,59 @@
+{
+  "job_id": "indeed-techflow-solutions-senior-python-backend-developer-austin",
+  "job_title": "Senior Python Backend Developer",
+  "company_name": "TechFlow Solutions Inc.",
+  "location_city": "Austin",
+  "location_country": "United States",
+  "remote_type": "HYBRID",
+  "employment_type": "FULL_TIME",
+  "date_posted": "2026-12-01",
+  "valid_through": "2027-01-15",
+  "valid_through_iso": "2027-01-15T23:59:59Z",
+  "salary_raw": "$128,000 – $156,000 a year",
+  "salary_currency": "USD",
+  "salary_min": 128000,
+  "salary_max": 156000,
+  "salary_unit": "YEAR",
+  "responsibilities": [
+    "Design and maintain Python services that power the company's order-management platform",
+    "Own REST and event-driven APIs end to end, from schema design to production monitoring",
+    "Optimize PostgreSQL queries and data models for high-volume workloads",
+    "Build and improve CI/CD pipelines for backend services",
+    "Partner with frontend engineers and product managers on feature delivery",
+    "Mentor mid-level engineers through code review and pairing",
+    "Participate in an on-call rotation shared with a follow-the-sun team"
+  ],
+  "qualifications": [
+    "2+ years of professional Python experience in production systems",
+    "Strong grasp of REST API design and asynchronous processing",
+    "Hands-on PostgreSQL experience, including query tuning",
+    "Experience with AWS and Kubernetes in a production setting",
+    "Clear written communication in a distributed team",
+    "Bachelor's degree in Computer Science or equivalent practical experience"
+  ],
+  "benefits": [
+    "Medical, dental, and vision coverage",
+    "401(k) with company match",
+    "Flexible hybrid schedule with two office days per week",
+    "Annual learning budget",
+    "22 days of paid vacation plus public holidays"
+  ],
+  "apply_url": "https://careers.techflow-solutions.example/apply/senior-python-backend-developer",
+  "source_portal": "Indeed",
+  "source_url": "https://www.indeed.example/viewjob?jk=tf9271a",
+  "raw_source_excerpt": "TechFlow Solutions Inc. is hiring a Senior Python Backend Developer in Austin, Texas. This is a full-time, hybrid role with two days per week in our Austin office. You will design and maintain Python services for our order-management platform, own REST and event-driven APIs, and optimize PostgreSQL for high-volume workloads. Requirements: 2+ years of professional Python experience, strong REST API design skills, hands-on PostgreSQL and query tuning, production experience with AWS and Kubernetes. Compensation: $128,000 - $156,000 a year, plus benefits including medical, dental and vision coverage and a 401(k) with company match. Posted December 1, 2026. Applications accepted through January 15, 2027. TechFlow Solutions, founded in 2015, builds order-management software used by a 45-engineer platform team across three offices. Apply via the official posting.",
+  "fetch_tier": "TIER_1_DIRECT",
+  "blocked_fields": [],
+  "grounded_facts": [
+    "founded in 2015",
+    "45-engineer platform team",
+    "two days per week in our Austin office",
+    "2+ years of professional Python experience",
+    "$128,000 - $156,000 a year",
+    "Posted December 1, 2026",
+    "January 15, 2027",
+    "22 days of paid vacation",
+    "across three offices"
+  ],
+  "injection_findings": []
+}

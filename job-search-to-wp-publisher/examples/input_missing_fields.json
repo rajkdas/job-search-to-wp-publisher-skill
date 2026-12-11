@@ -1,0 +1,26 @@
+{
+  "scenario": "Stage 1 intake: the prompt names keywords, freshness, and result limit, but omits target_country. The skill must ask ONLY for the missing required field (Q3) and auto-apply the optional defaults (writing_language from the chosen country, result_limit already given).",
+  "user_prompt": "Find Python Backend Developer and Data Engineer jobs posted in the last 3 days, show me the top 5",
+  "detected_parameters": {
+    "keywords": ["Python Backend Developer", "Data Engineer"],
+    "max_past_days": 3,
+    "result_limit": 5
+  },
+  "missing_required_parameters": ["target_country"],
+  "optional_parameters_defaulted": {
+    "writing_language": "resolved from target_country answer via data/country_job_portals.json",
+    "result_limit_note": "already provided by the user (5)"
+  },
+  "expected_behavior": {
+    "menu": "Ask Q3 (target country) only. Use references/interactive_prompts.md wording.",
+    "strict_gate": "No search runs until the user confirms the target country.",
+    "after_answer": "State the resolved run config in one line, including writing_language default and result_limit 5.",
+    "keyword_splitting": "Two keywords -> two parallel query batches per adapters/search_engines.md section 2 (max 5 keywords).",
+    "retention": "Display top 5; retain all valid records for pagination ('more')."
+  },
+  "human_review_points": [
+    "No re-asking of keywords, freshness, or result limit",
+    "Country menu lists all 9 supported countries plus the free-text option",
+    "Recommended freshness preset is NOT asked again (already answered)"
+  ]
+}

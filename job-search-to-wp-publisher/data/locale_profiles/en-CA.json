@@ -1,0 +1,101 @@
+{
+  "locale": "en-CA",
+  "language_name": "English (Canada)",
+  "written_for_countries": [
+    "Canada"
+  ],
+  "date_format": "YYYY-MM-DD",
+  "date_format_example": "2027-01-15",
+  "long_date_example": "January 15, 2027",
+  "month_names": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+  ],
+  "currency": "CAD",
+  "currency_symbol": "$",
+  "currency_format_example": "$95,000 a year",
+  "number_format": {
+    "thousand_separator": ",",
+    "decimal_separator": ".",
+    "example": "95,000"
+  },
+  "salary": {
+    "common_unit": "YEAR",
+    "unit_words": {
+      "HOUR": "per hour",
+      "DAY": "per day",
+      "WEEK": "per week",
+      "MONTH": "per month",
+      "YEAR": "a year"
+    },
+    "format_example": "$95,000 – $110,000 a year",
+    "notes": "Annual figures standard for salaried roles; hourly rates common in trades and retail. Symbol before the amount. Keep the source currency; never convert."
+  },
+  "tone": {
+    "formality": "informal to semi-formal",
+    "address_form": "Direct second person, courteous ('you will support', 'we welcome applicants').",
+    "vocabulary_notes": "Canadian spelling mixes UK and US conventions (colour, but organize). 'Resume' not 'CV'. Bilingual French/English posting is a plus; never translate the employer's own title."
+  },
+  "common_job_terms": {
+    "role": "role / position",
+    "company": "company",
+    "location": "location",
+    "salary": "salary",
+    "requirements": "requirements",
+    "responsibilities": "what you will do",
+    "benefits": "benefits",
+    "apply": "how to apply",
+    "expiry": "application deadline",
+    "job_post": "job posting",
+    "not_stated": "not specified in source listing"
+  },
+  "box5_labels": {
+    "salary": "Salary",
+    "expiry": "Expiry Date"
+  },
+  "not_specified_phrases": [
+    "Not specified in source listing"
+  ],
+  "hashtags_common": [
+    "#CanadaJobs",
+    "#Hiring",
+    "#JobSearch",
+    "#Careers"
+  ],
+  "social": {
+    "facebook_style": "Friendly and practical. Lead with role + city + pay. Note remote/hybrid status. Short bullets.",
+    "linkedin_style": "Professional and specific. Lead with scope and impact. Concrete qualifications. No hype."
+  },
+  "cta_examples": {
+    "apply": "Apply through the official link in the article."
+  },
+  "visual_banner": {
+    "kicker_label": "CAREER OPPORTUNITY",
+    "offer_label": "NOW HIRING",
+    "footer_label": "FULL ROLE ANALYSIS & REQUIREMENTS"
+  },
+  "job_title_synonyms": {
+    "sales associate": "retail sales clerk",
+    "customer service representative": "client service agent",
+    "administrative assistant": "office clerk",
+    "warehouse worker": "distribution associate",
+    "cook": "line cook"
+  },
+  "theme": {
+    "bg1": "#0D1B2A",
+    "bg2": "#1B496B",
+    "accent": "#E63946",
+    "text": "#F8FAFC",
+    "muted": "#A9B4C2"
+  }
+}

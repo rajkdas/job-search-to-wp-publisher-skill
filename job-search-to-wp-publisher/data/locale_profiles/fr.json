@@ -1,0 +1,103 @@
+{
+  "locale": "fr",
+  "language_name": "French",
+  "written_for_countries": [
+    "France"
+  ],
+  "date_format": "DD/MM/YYYY",
+  "date_format_example": "31/12/2026",
+  "long_date_example": "31 décembre 2026",
+  "month_names": [
+    "janvier",
+    "février",
+    "mars",
+    "avril",
+    "mai",
+    "juin",
+    "juillet",
+    "août",
+    "septembre",
+    "octobre",
+    "novembre",
+    "décembre"
+  ],
+  "currency": "EUR",
+  "currency_symbol": "€",
+  "currency_format_example": "2 800 € – 3 400 € par mois",
+  "number_format": {
+    "thousand_separator": " ",
+    "decimal_separator": ",",
+    "example": "2 800",
+    "grouping_note": "French convention uses a thin/non-breaking space or no separator: 2800 € or 2 800 €"
+  },
+  "salary": {
+    "common_unit": "YEAR",
+    "unit_words": {
+      "HOUR": "par heure",
+      "DAY": "par jour",
+      "WEEK": "par semaine",
+      "MONTH": "par mois",
+      "YEAR": "par an"
+    },
+    "format_example": "38 000 € – 45 000 € par an (salaire brut annuel)",
+    "notes": "Annual brut (salaire annuel brut) is standard; monthly figures common in hospitality. Keep the source unit exactly. Symbol after the amount with a space. Keep the source currency; never convert."
+  },
+  "tone": {
+    "formality": "formal (vous)",
+    "address_form": "'Vous' by default. 'Tu' only when the source addresses candidates informally.",
+    "vocabulary_notes": "Use 'CDI', 'CDD', 'temps plein', 'salaire brut annuel', 'contrat'. Keep the source job title verbatim. French spacing: a space before double punctuation (: ; ! ?)."
+  },
+  "common_job_terms": {
+    "role": "poste",
+    "company": "entreprise",
+    "location": "lieu",
+    "salary": "rémunération",
+    "requirements": "profil recherché",
+    "responsibilities": "vos missions",
+    "benefits": "les avantages",
+    "apply": "comment postuler",
+    "expiry": "date limite",
+    "job_post": "offre d'emploi",
+    "not_stated": "non précisé dans l'annonce source"
+  },
+  "box5_labels": {
+    "salary": "Salaire",
+    "expiry": "Date d'expiration"
+  },
+  "not_specified_phrases": [
+    "Non précisé dans l'annonce source"
+  ],
+  "hashtags_common": [
+    "#Emploi",
+    "#Recrutement",
+    "#OffresEmploi",
+    "#Jobs"
+  ],
+  "social": {
+    "facebook_style": "Direct et pratique pour les groupes d'emploi. Commencez par poste + ville + rémunération. Puces courtes. Un appel à l'action clair.",
+    "linkedin_style": "Professionnel et concret. Commencez par les missions et l'impact. Compétences précises. Pas d'exagération."
+  },
+  "cta_examples": {
+    "apply": "Postulez via le lien officiel de l'article."
+  },
+  "visual_banner": {
+    "kicker_label": "OPPORTUNITÉ DE CARRIÈRE",
+    "offer_label": "OFFRE D'EMPLOI",
+    "footer_label": "ANALYSE DU POSTE & CRITÈRES"
+  },
+  "job_title_synonyms": {
+    "visual merchandiser": "décorateur vitriniste",
+    "window dresser": "décorateur vitriniste",
+    "vendeur": "conseiller de vente",
+    "sales associate": "vendeur / vendeuse",
+    "comptable": "collaborateur comptable",
+    "magasinier": "agent logistique"
+  },
+  "theme": {
+    "bg1": "#0A1931",
+    "bg2": "#185ADB",
+    "accent": "#FFC947",
+    "text": "#F8FAFC",
+    "muted": "#9FB3C8"
+  }
+}

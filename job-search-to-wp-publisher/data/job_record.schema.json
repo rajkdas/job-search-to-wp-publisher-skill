@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "job-search-to-wp-publisher/data/job_record.schema.json",
+  "title": "JobRecord",
+  "description": "Canonical normalized record passed between adapters/job.md and scripts/*.py. Required fields drive every output box. Provenance fields (fetch_tier, blocked_fields, grounded_facts, injection_findings) record how the record was built; scripts read them but never invent values.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "job_id",
+    "job_title",
+    "company_name",
+    "location_city",
+    "location_country",
+    "remote_type",
+    "employment_type",
+    "date_posted",
+    "source_portal",
+    "source_url",
+    "responsibilities",
+    "qualifications"
+  ],
+  "properties": {
+    "job_id": {
+      "type": "string",
+      "description": "Stable slug: portal + company + title + city, lowercased kebab-case."
+    },
+    "job_title": { "type": "string" },
+    "company_name": { "type": "string" },
+    "location_city": { "type": "string" },
+    "location_country": { "type": "string" },
+    "remote_type": {
+      "type": "string",
+      "enum": ["ON_SITE", "HYBRID", "REMOTE", "UNSPECIFIED"]
+    },
+    "employment_type": {
+      "type": "string",
+      "enum": ["FULL_TIME", "PART_TIME", "CONTRACT", "TEMPORARY", "INTERN", "OTHER"]
+    },
+    "date_posted": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "valid_through": {
+      "type": ["string", "null"],
+      "description": "Application deadline as YYYY-MM-DD, or null when the source does not state one."
+    },
+    "valid_through_iso": {
+      "type": ["string", "null"],
+      "description": "Application deadline as ISO 8601 datetime (used verbatim in JSON-LD validThrough), or null."
+    },
+    "salary_raw": {
+      "type": ["string", "null"],
+      "description": "Salary exactly as the source states it. Never reworded, never converted."
+    },
+    "salary_currency": { "type": ["string", "null"] },
+    "salary_min": { "type": ["number", "null"] },
+    "salary_max": { "type": ["number", "null"] },
+    "salary_unit": {
+      "type": ["string", "null"],
+      "enum": ["HOUR", "DAY", "WEEK", "MONTH", "YEAR", null]
+    },
+    "responsibilities": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "qualifications": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "benefits": { "type": "array", "items": { "type": "string" } },
+    "apply_url": {
+      "type": "string",
+      "description": "Official apply link. Must come from the fetched source or a verified search snippet; never constructed."
+    },
+    "source_portal": { "type": "string" },
+    "source_url": { "type": "string" },
+    "raw_source_excerpt": {
+      "type": "string",
+      "description": "Verbatim excerpt of the fetched listing (best-effort, 100-250 words). Ground truth for fact_diff.py and the <30% 5-gram overlap gate in validate_output.py. Empty string only when even Tier 3 yields nothing."
+    },
+    "fetch_tier": {
+      "type": "string",
+      "enum": ["TIER_1_DIRECT", "TIER_2_ATS_MIRROR", "TIER_3_SNIPPET_SYNTHESIS"],
+      "description": "Which tier of the 3-tier fetch fallback produced this record."
+    },
+    "blocked_fields": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Fields left null because the source was paywalled or login-walled (e.g. [\"salary_raw\", \"valid_through\"])."
+    },
+    "grounded_facts": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Short verbatim snippets from the source (numbers, named facts) that the editorial voice may reuse. fact_diff.py treats them as grounded."
+    },
+    "injection_findings": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Injection signatures found and stripped at ingest, per references/precedence_and_safety.md."
+    }
+  }
+}

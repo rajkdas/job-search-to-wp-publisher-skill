@@ -1,0 +1,103 @@
+{
+  "locale": "de",
+  "language_name": "German",
+  "written_for_countries": [
+    "Germany",
+    "Austria",
+    "Switzerland"
+  ],
+  "date_format": "DD.MM.YYYY",
+  "date_format_example": "31.12.2026",
+  "long_date_example": "31. Dezember 2026",
+  "month_names": [
+    "Januar",
+    "Februar",
+    "März",
+    "April",
+    "Mai",
+    "Juni",
+    "Juli",
+    "August",
+    "September",
+    "Oktober",
+    "November",
+    "Dezember"
+  ],
+  "currency": "EUR",
+  "currency_symbol": "€",
+  "currency_format_example": "4.800 € pro Monat",
+  "number_format": {
+    "thousand_separator": ".",
+    "decimal_separator": ",",
+    "example": "4.800"
+  },
+  "salary": {
+    "common_unit": "MONTH",
+    "unit_words": {
+      "HOUR": "pro Stunde",
+      "DAY": "pro Tag",
+      "WEEK": "pro Woche",
+      "MONTH": "pro Monat",
+      "YEAR": "pro Jahr"
+    },
+    "format_example": "4.800 € – 5.600 € brutto pro Monat",
+    "notes": "Monthly gross (Bruttomonatsgehalt) is the dominant convention; annual figures appear in senior roles. Symbol usually after the amount. Period as thousands separator. Keep the source currency; never convert."
+  },
+  "tone": {
+    "formality": "formal (Sie)",
+    "address_form": "'Sie' unless the user explicitly requests 'du'. Job-board convention: 'Bewerben Sie sich'.",
+    "vocabulary_notes": "Capitalise all nouns. Use 'Vollzeit', 'Teilzeit', 'unbefristet', 'Bruttomonatsgehalt', 'Tarifvertrag'. Keep the source job title even when a German synonym exists. ß after long vowels."
+  },
+  "common_job_terms": {
+    "role": "Position",
+    "company": "Unternehmen",
+    "location": "Standort",
+    "salary": "Gehalt",
+    "requirements": "Anforderungen",
+    "responsibilities": "Ihre Aufgaben",
+    "benefits": "Wir bieten",
+    "apply": "So bewerben Sie sich",
+    "expiry": "Bewerbungsfrist",
+    "job_post": "Stellenanzeige",
+    "not_stated": "in der Quellanzeige nicht angegeben"
+  },
+  "box5_labels": {
+    "salary": "Gehalt",
+    "expiry": "Bewerbungsfrist"
+  },
+  "not_specified_phrases": [
+    "Nicht in der Quellanzeige angegeben"
+  ],
+  "hashtags_common": [
+    "#Jobs",
+    "#Karriere",
+    "#Jobangebot",
+    "#Stellenangebot"
+  ],
+  "social": {
+    "facebook_style": "Klar und sachlich für Jobgruppen. Einstieg mit Rolle + Stadt + Gehalt. Kurze Stichpunkte. Ein klarer Handlungsaufruf.",
+    "linkedin_style": "Professionell und konkret. Einstieg mit Verantwortung und Wirkung. Konkrete Anforderungen. Keine Werbung."
+  },
+  "cta_examples": {
+    "apply": "Bewerben Sie sich über den offiziellen Link im Artikel."
+  },
+  "visual_banner": {
+    "kicker_label": "KARRIERECHANCE",
+    "offer_label": "STELLENANGEBOT",
+    "footer_label": "STELLENANALYSE & ANFORDERUNGEN"
+  },
+  "job_title_synonyms": {
+    "verkäufer": "verkaufsfachkraft",
+    "buchhalter": "finanzbuchhalter",
+    "softwareentwickler": "programmierer",
+    "kundenberater": "servicemitarbeiter",
+    "pflegefachkraft": "pflegeprofi"
+  },
+  "theme": {
+    "bg1": "#111827",
+    "bg2": "#1F2937",
+    "accent": "#D97706",
+    "text": "#F9FAFB",
+    "muted": "#9CA3AF"
+  }
+}

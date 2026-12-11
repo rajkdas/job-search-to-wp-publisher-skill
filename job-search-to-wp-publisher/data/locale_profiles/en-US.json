@@ -1,0 +1,101 @@
+{
+  "locale": "en-US",
+  "language_name": "English (US)",
+  "written_for_countries": [
+    "United States"
+  ],
+  "date_format": "MM/DD/YYYY",
+  "date_format_example": "01/15/2027",
+  "long_date_example": "January 15, 2027",
+  "month_names": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+  ],
+  "currency": "USD",
+  "currency_symbol": "$",
+  "currency_format_example": "$128,000 a year",
+  "number_format": {
+    "thousand_separator": ",",
+    "decimal_separator": ".",
+    "example": "128,000"
+  },
+  "salary": {
+    "common_unit": "YEAR",
+    "unit_words": {
+      "HOUR": "per hour",
+      "DAY": "per day",
+      "WEEK": "per week",
+      "MONTH": "per month",
+      "YEAR": "a year"
+    },
+    "format_example": "$128,000 – $156,000 a year",
+    "notes": "Annual gross figures are standard. Symbol before the amount; comma as thousands separator. Keep the source currency; never convert."
+  },
+  "tone": {
+    "formality": "informal",
+    "address_form": "Direct second person ('you will own', 'apply today'). No honorifics.",
+    "vocabulary_notes": "US spelling (organize, color, labor). Use 'full-time' hyphenated. 'Resume' rather than 'CV' for US-based sources."
+  },
+  "common_job_terms": {
+    "role": "role / position",
+    "company": "company",
+    "location": "location",
+    "salary": "salary",
+    "requirements": "requirements",
+    "responsibilities": "what you will do",
+    "benefits": "what the company offers",
+    "apply": "how to apply",
+    "expiry": "application deadline",
+    "job_post": "job posting",
+    "not_stated": "not specified in source listing"
+  },
+  "box5_labels": {
+    "salary": "Salary",
+    "expiry": "Expiry Date"
+  },
+  "not_specified_phrases": [
+    "Not specified in source listing"
+  ],
+  "hashtags_common": [
+    "#Jobs",
+    "#Hiring",
+    "#JobSearch",
+    "#Careers"
+  ],
+  "social": {
+    "facebook_style": "Warm, plain-spoken, group-friendly. Lead with role + city + pay. Short bullets. One clear call to action.",
+    "linkedin_style": "Professional and specific. Lead with what the person will own or ship. Reference concrete qualifications. No hype."
+  },
+  "cta_examples": {
+    "apply": "Apply through the official link in the article."
+  },
+  "visual_banner": {
+    "kicker_label": "CAREER OPPORTUNITY",
+    "offer_label": "NOW HIRING",
+    "footer_label": "FULL ROLE ANALYSIS & REQUIREMENTS"
+  },
+  "job_title_synonyms": {
+    "sales associate": "store clerk",
+    "customer service representative": "customer support agent",
+    "software engineer": "software developer",
+    "administrative assistant": "office administrator",
+    "account manager": "client partner"
+  },
+  "theme": {
+    "bg1": "#0F172A",
+    "bg2": "#1E40AF",
+    "accent": "#F59E0B",
+    "text": "#F8FAFC",
+    "muted": "#94A3B8"
+  }
+}

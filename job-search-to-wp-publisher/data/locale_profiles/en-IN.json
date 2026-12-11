@@ -1,0 +1,102 @@
+{
+  "locale": "en-IN",
+  "language_name": "English (India)",
+  "written_for_countries": [
+    "India"
+  ],
+  "date_format": "DD/MM/YYYY",
+  "date_format_example": "15/01/2027",
+  "long_date_example": "15 January 2027",
+  "month_names": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+  ],
+  "currency": "INR",
+  "currency_symbol": "₹",
+  "currency_format_example": "₹12 – ₹18 LPA",
+  "number_format": {
+    "thousand_separator": ",",
+    "decimal_separator": ".",
+    "example": "1,50,000",
+    "grouping": "Indian (lakh/crore): 1,50,000 = one hundred fifty thousand"
+  },
+  "salary": {
+    "common_unit": "YEAR",
+    "unit_words": {
+      "HOUR": "per hour",
+      "DAY": "per day",
+      "WEEK": "per week",
+      "MONTH": "per month",
+      "YEAR": "per annum"
+    },
+    "format_example": "₹12 – ₹18 LPA (₹1,00,000 – ₹1,50,000 per month)",
+    "notes": "Annual CTC in LPA (lakhs per annum) is the dominant convention for salaried roles; hourly roles quote per-shift or per-hour rates. Keep the source unit; never convert LPA to monthly unless the source states both."
+  },
+  "tone": {
+    "formality": "semi-formal",
+    "address_form": "Direct second person ('you will handle'). Courteous but not stiff; avoid archaic officialese ('kindly do the needful').",
+    "vocabulary_notes": "Indian English spelling (organise, colour, lakhs). 'Notice period', 'CTC', 'fresher' and 'work from home' are standard terms. Spell out 'years of experience' on first use."
+  },
+  "common_job_terms": {
+    "role": "role / position",
+    "company": "company",
+    "location": "location",
+    "salary": "salary / CTC",
+    "requirements": "requirements",
+    "responsibilities": "what you will do",
+    "benefits": "what the company offers",
+    "apply": "how to apply",
+    "expiry": "application deadline",
+    "job_post": "job opening",
+    "not_stated": "not specified in source listing"
+  },
+  "box5_labels": {
+    "salary": "Salary",
+    "expiry": "Expiry Date"
+  },
+  "not_specified_phrases": [
+    "Not specified in source listing"
+  ],
+  "hashtags_common": [
+    "#JobsInIndia",
+    "#Hiring",
+    "#JobAlert",
+    "#Careers"
+  ],
+  "social": {
+    "facebook_style": "Direct and practical for job-seeker groups. Lead with role + city + CTC. Mention 'work from office / hybrid / work from home' explicitly — it is the top filter for Indian candidates.",
+    "linkedin_style": "Professional and specific. Lead with scope, tech or domain, and growth. Concrete qualifications. No hype."
+  },
+  "cta_examples": {
+    "apply": "Apply through the official link in the article."
+  },
+  "visual_banner": {
+    "kicker_label": "CAREER OPPORTUNITY",
+    "offer_label": "NOW HIRING",
+    "footer_label": "FULL ROLE ANALYSIS & REQUIREMENTS"
+  },
+  "job_title_synonyms": {
+    "sales executive": "business development executive",
+    "customer support executive": "customer care executive",
+    "software developer": "software engineer",
+    "accounts executive": "accounts officer",
+    "back office executive": "operations executive"
+  },
+  "theme": {
+    "bg1": "#141B2E",
+    "bg2": "#16697A",
+    "accent": "#FFA62B",
+    "text": "#F8FAFC",
+    "muted": "#9FB3C8"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "locale": "en-GB",
+  "language_name": "English (UK)",
+  "written_for_countries": [
+    "United Kingdom"
+  ],
+  "date_format": "DD/MM/YYYY",
+  "date_format_example": "15/01/2027",
+  "long_date_example": "15 January 2027",
+  "month_names": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+  ],
+  "currency": "GBP",
+  "currency_symbol": "£",
+  "currency_format_example": "£52,000 per annum",
+  "number_format": {
+    "thousand_separator": ",",
+    "decimal_separator": ".",
+    "example": "52,000"
+  },
+  "salary": {
+    "common_unit": "YEAR",
+    "unit_words": {
+      "HOUR": "per hour",
+      "DAY": "per day",
+      "WEEK": "per week",
+      "MONTH": "per month",
+      "YEAR": "per annum"
+    },
+    "format_example": "£52,000 – £61,000 per annum",
+    "notes": "Annual salary ('per annum' or 'pro rata' for part-time) is standard. Symbol before the amount. Keep the source currency; never convert."
+  },
+  "tone": {
+    "formality": "semi-formal",
+    "address_form": "Direct second person, measured tone ('you will be responsible for'). Understatement over hype.",
+    "vocabulary_notes": "British spelling (organise, colour, centre). 'CV' not 'resume'. 'Full-time' hyphenated. Use 'whilst' sparingly."
+  },
+  "common_job_terms": {
+    "role": "role / position",
+    "company": "company",
+    "location": "location",
+    "salary": "salary",
+    "requirements": "requirements",
+    "responsibilities": "what you will do",
+    "benefits": "benefits",
+    "apply": "how to apply",
+    "expiry": "application deadline",
+    "job_post": "job advert",
+    "not_stated": "not specified in source listing"
+  },
+  "box5_labels": {
+    "salary": "Salary",
+    "expiry": "Expiry Date"
+  },
+  "not_specified_phrases": [
+    "Not specified in source listing"
+  ],
+  "hashtags_common": [
+    "#JobsUK",
+    "#Hiring",
+    "#JobSearch",
+    "#Careers"
+  ],
+  "social": {
+    "facebook_style": "Plain, friendly, practical. Lead with role + city + salary. Short bullets. One clear call to action.",
+    "linkedin_style": "Professional and specific. Lead with scope and impact. Concrete qualifications. No hype."
+  },
+  "cta_examples": {
+    "apply": "Apply through the official link in the article."
+  },
+  "visual_banner": {
+    "kicker_label": "CAREER OPPORTUNITY",
+    "offer_label": "NEW VACANCY",
+    "footer_label": "FULL ROLE ANALYSIS & REQUIREMENTS"
+  },
+  "job_title_synonyms": {
+    "sales assistant": "store assistant",
+    "shop assistant": "retail assistant",
+    "call centre agent": "contact centre advisor",
+    "software engineer": "software developer",
+    "personal assistant": "executive assistant"
+  },
+  "theme": {
+    "bg1": "#0B1F3A",
+    "bg2": "#0E4C92",
+    "accent": "#C8102E",
+    "text": "#F8FAFC",
+    "muted": "#9FB3C8"
+  }
+}

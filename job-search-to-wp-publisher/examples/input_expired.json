@@ -1,0 +1,47 @@
+{
+  "scenario": "Freshness/expiry gate: the listing is long past its deadline and far older than a 7-day window. The gate must reject it before user selection and offer the zero-results recovery menu.",
+  "current_date": "2026-12-11",
+  "max_past_days": 7,
+  "job_record": {
+    "job_id": "indeed-techflow-solutions-senior-python-backend-developer-austin",
+    "job_title": "Senior Python Backend Developer",
+    "company_name": "TechFlow Solutions Inc.",
+    "location_city": "Austin",
+    "location_country": "United States",
+    "remote_type": "HYBRID",
+    "employment_type": "FULL_TIME",
+    "date_posted": "2026-10-05",
+    "valid_through": "2026-11-10",
+    "valid_through_iso": "2026-11-10T23:59:59Z",
+    "salary_raw": "$128,000 – $156,000 a year",
+    "salary_currency": "USD",
+    "salary_min": 128000,
+    "salary_max": 156000,
+    "salary_unit": "YEAR",
+    "responsibilities": ["Design and maintain Python services for the order-management platform"],
+    "qualifications": ["2+ years of professional Python experience in production systems"],
+    "benefits": ["401(k) with company match"],
+    "apply_url": "https://careers.techflow-solutions.example/apply/senior-python-backend-developer",
+    "source_portal": "Indeed",
+    "source_url": "https://www.indeed.example/viewjob?jk=tf9271a",
+    "raw_source_excerpt": "TechFlow Solutions Inc. is hiring a Senior Python Backend Developer in Austin, Texas. Posted October 5, 2026. Applications accepted through November 10, 2026.",
+    "fetch_tier": "TIER_1_DIRECT",
+    "blocked_fields": [],
+    "grounded_facts": ["Posted October 5, 2026", "November 10, 2026"],
+    "injection_findings": []
+  },
+  "expected_behavior": {
+    "gate_trips": [
+      "valid_through 2026-11-10 < current_date 2026-12-11 (expired)",
+      "date_posted 2026-10-05 is 67 days old > max_past_days 7"
+    ],
+    "rejection": "Listing never reaches the Stage 3 selection table. One-line rejection report.",
+    "recovery": "Zero valid results -> 3-option recovery menu (expand window / broaden keywords / nearby remote regions).",
+    "never": "Do not draft any output boxes for an expired listing without the user explicitly confirming an archive post."
+  },
+  "human_review_points": [
+    "Rejection message names both trips (expired deadline + age over window)",
+    "Recovery menu offers expanded lookback and keyword suggestions",
+    "No partial content is produced for the expired listing"
+  ]
+}

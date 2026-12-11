@@ -1,0 +1,101 @@
+{
+  "locale": "en-AU",
+  "language_name": "English (Australia)",
+  "written_for_countries": [
+    "Australia"
+  ],
+  "date_format": "DD/MM/YYYY",
+  "date_format_example": "15/01/2027",
+  "long_date_example": "15 January 2027",
+  "month_names": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+  ],
+  "currency": "AUD",
+  "currency_symbol": "$",
+  "currency_format_example": "$120,000 + super",
+  "number_format": {
+    "thousand_separator": ",",
+    "decimal_separator": ".",
+    "example": "120,000"
+  },
+  "salary": {
+    "common_unit": "YEAR",
+    "unit_words": {
+      "HOUR": "per hour",
+      "DAY": "per day",
+      "WEEK": "per week",
+      "MONTH": "per month",
+      "YEAR": "per year"
+    },
+    "format_example": "$120,000 – $135,000 + superannuation",
+    "notes": "Annual package figures standard; 'plus super' (superannuation) commonly appended when the source states it. Hourly rates common in hospitality and trades. Keep the source currency; never convert."
+  },
+  "tone": {
+    "formality": "informal",
+    "address_form": "Direct, warm second person ('you will be across', 'come join us'). Plain Australian English.",
+    "vocabulary_notes": "Australian spelling (organise, colour). 'CV' or 'resume' both fine. Casual contractions acceptable in social copy; keep the article measured."
+  },
+  "common_job_terms": {
+    "role": "role / position",
+    "company": "company",
+    "location": "location",
+    "salary": "salary / package",
+    "requirements": "requirements",
+    "responsibilities": "what you will do",
+    "benefits": "perks / benefits",
+    "apply": "how to apply",
+    "expiry": "application deadline",
+    "job_post": "job ad",
+    "not_stated": "not specified in source listing"
+  },
+  "box5_labels": {
+    "salary": "Salary",
+    "expiry": "Expiry Date"
+  },
+  "not_specified_phrases": [
+    "Not specified in source listing"
+  ],
+  "hashtags_common": [
+    "#AusJobs",
+    "#Hiring",
+    "#JobSearch",
+    "#Careers"
+  ],
+  "social": {
+    "facebook_style": "Relaxed and practical. Lead with role + city + pay. Short bullets. One clear call to action.",
+    "linkedin_style": "Professional and specific. Lead with scope and impact. Concrete qualifications. No hype."
+  },
+  "cta_examples": {
+    "apply": "Apply through the official link in the article."
+  },
+  "visual_banner": {
+    "kicker_label": "CAREER OPPORTUNITY",
+    "offer_label": "JOB OPENING",
+    "footer_label": "FULL ROLE ANALYSIS & REQUIREMENTS"
+  },
+  "job_title_synonyms": {
+    "retail assistant": "sales assistant",
+    "customer service officer": "client service officer",
+    "trade assistant": "trades assistant",
+    "receptionist": "front desk officer",
+    "storeperson": "warehouse operator"
+  },
+  "theme": {
+    "bg1": "#102A43",
+    "bg2": "#1F7A8C",
+    "accent": "#F4A261",
+    "text": "#F8FAFC",
+    "muted": "#9FB3C8"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "version": "2.0.0",
+  "updated": "2026-12-11",
+  "about": "Country-to-job-board routing table for Stage 2 (multi-engine discovery). SKILL.md and adapters/search_engines.md read this file. To support a new country: add one object to \"countries\" (and optionally one locale profile in data/locale_profiles/). No script changes are required.",
+  "default_result_limit": 10,
+  "max_keywords_per_search": 5,
+  "recency_placeholder": "{recency}",
+  "countries": {
+    "united-states": {
+      "country_name": "United States",
+      "aliases": ["USA", "US", "U.S.", "United States of America", "America", "United States"],
+      "locale": "en-US",
+      "default_writing_language": "en-US",
+      "currency": "USD",
+      "currency_symbol": "$",
+      "date_format": "MM/DD/YYYY",
+      "search_engines": ["Google Jobs"],
+      "site_scopes": ["site:linkedin.com/jobs", "site:indeed.com", "site:glassdoor.com", "site:ziprecruiter.com"],
+      "local_portals": ["Indeed", "Glassdoor", "ZipRecruiter", "LinkedIn Jobs"],
+      "query_templates": [
+        "{keyword} jobs in United States posted {recency}",
+        "{site_scope} {keyword} {recency}",
+        "{keyword} careers {city} apply"
+      ],
+      "nearby_remote_regions": ["Canada", "Remote (US time zones)"]
+    },
+    "united-kingdom": {
+      "country_name": "United Kingdom",
+      "aliases": ["UK", "U.K.", "Britain", "Great Britain", "United Kingdom"],
+      "locale": "en-GB",
+      "default_writing_language": "en-GB",
+      "currency": "GBP",
+      "currency_symbol": "£",
+      "date_format": "DD/MM/YYYY",
+      "search_engines": ["Google Jobs"],
+      "site_scopes": ["site:linkedin.com/jobs", "site:uk.indeed.com", "site:reed.co.uk", "site:totaljobs.com", "site:cv-library.co.uk"],
+      "local_portals": ["Reed", "Totaljobs", "CV-Library", "Indeed UK", "LinkedIn Jobs"],
+      "query_templates": [
+        "{keyword} jobs in United Kingdom posted {recency}",
+        "{site_scope} {keyword} {recency}",
+        "{keyword} careers {city} apply"
+      ],
+      "nearby_remote_regions": ["Ireland", "Remote (UK time zone)"]
+    },
+    "india": {
+      "country_name": "India",
+      "aliases": ["IN", "Bharat", "India"],
+      "locale": "en-IN",
+      "default_writing_language": "en-IN",
+      "currency": "INR",
+      "currency_symbol": "₹",
+      "date_format": "DD/MM/YYYY",
+      "search_engines": ["Google Jobs"],
+      "site_scopes": ["site:linkedin.com/jobs", "site:naukri.com", "site:in.indeed.com", "site:foundit.in", "site:shine.com"],
+      "local_portals": ["Naukri", "Foundit", "Shine", "Indeed India", "LinkedIn Jobs"],
+      "query_templates": [
+        "{keyword} jobs in India posted {recency}",
+        "{site_scope} {keyword} {recency}",
+        "{keyword} vacancies {city} apply"
+      ],
+      "nearby_remote_regions": ["Remote (India time zone)", "Singapore"]
+    },
+    "canada": {
+      "country_name": "Canada",
+      "aliases": ["CA", "Canada"],
+      "locale": "en-CA",
+      "default_writing_language": "en-CA",
+      "currency": "CAD",
+      "currency_symbol": "$",
+      "date_format": "YYYY-MM-DD",
+      "search_engines": ["Google Jobs"],
+      "site_scopes": ["site:linkedin.com/jobs", "site:ca.indeed.com", "site:jobbank.gc.ca", "site:workopolis.com"],
+      "local_portals": ["Job Bank (jobbank.gc.ca)", "Indeed Canada", "Workopolis", "LinkedIn Jobs"],
+      "query_templates": [
+        "{keyword} jobs in Canada posted {recency}",
+        "{site_scope} {keyword} {recency}",
+        "{keyword} careers {city} apply"
+      ],
+      "nearby_remote_regions": ["United States", "Remote (Canada time zones)"]
+    },
+    "germany": {
+      "country_name": "Germany",
+      "aliases": ["DE", "Deutschland", "Germany"],
+      "locale": "de",
+      "default_writing_language": "de",
+      "currency": "EUR",
+      "currency_symbol": "€",
+      "date_format": "DD.MM.YYYY",
+      "search_engines": ["Google Jobs"],
+      "site_scopes": ["site:linkedin.com/jobs", "site:de.indeed.com", "site:stepstone.de", "site:xing.com/jobs", "site:arbeitsagentur.de"],
+      "local_portals": ["Stepstone", "XING Jobs", "Bundesagentur für Arbeit", "Indeed Deutschland", "LinkedIn Jobs"],
+      "query_templates": [
+        "{keyword} Stellen in Deutschland {recency}",
+        "{site_scope} {keyword} {recency}",
+        "{keyword} jobs in Germany posted {recency}"
+      ],
+      "nearby_remote_regions": ["Austria", "Switzerland", "Remote (EU time zone)"]
+    },
+    "australia": {
+      "country_name": "Australia",
+      "aliases": ["AU", "Aussie", "Australia"],
+      "locale": "en-AU",
+      "default_writing_language": "en-AU",
+      "currency": "AUD",
+      "currency_symbol": "$",
+      "date_format": "DD/MM/YYYY",
+      "search_engines": ["Google Jobs"],
+      "site_scopes": ["site:linkedin.com/jobs", "site:seek.com.au", "site:au.indeed.com", "site:jora.com"],
+      "local_portals": ["SEEK", "Jora", "Indeed Australia", "LinkedIn Jobs"],
+      "query_templates": [
+        "{keyword} jobs in Australia posted {recency}",
+        "{site_scope} {keyword} {recency}",
+        "{keyword} careers {city} apply"
+      ],
+      "nearby_remote_regions": ["New Zealand", "Remote (AU time zones)"]
+    },
+    "italy": {
+      "country_name": "Italy",
+      "aliases": ["IT", "Italia", "Italy"],
+      "locale": "it",
+      "default_writing_language": "it",
+      "currency": "EUR",
+      "currency_symbol": "€",
+      "date_format": "DD/MM/YYYY",
+      "search_engines": ["Google Jobs"],
+      "site_scopes": ["site:linkedin.com/jobs", "site:it.indeed.com", "site:infojobs.it", "site:subito.it", "site:monster.it"],
+      "local_portals": ["InfoJobs", "Subito.it Lavoro", "Monster Italia", "Indeed Italia", "LinkedIn Jobs"],
+      "query_templates": [
+        "{keyword} offerte di lavoro in Italia {recency}",
+        "{site_scope} {keyword} {recency}",
+        "{keyword} jobs in Italy posted {recency}"
+      ],
+      "nearby_remote_regions": ["Remote (EU time zone)", "Spain"]
+    },
+    "spain": {
+      "country_name": "Spain",
+      "aliases": ["ES", "España", "Spain"],
+      "locale": "es",
+      "default_writing_language": "es",
+      "currency": "EUR",
+      "currency_symbol": "€",
+      "date_format": "DD/MM/YYYY",
+      "search_engines": ["Google Jobs"],
+      "site_scopes": ["site:linkedin.com/jobs", "site:es.indeed.com", "site:infojobs.net", "site:tecnoempleo.com"],
+      "local_portals": ["InfoJobs", "Tecnoempleo", "Indeed España", "LinkedIn Jobs"],
+      "query_templates": [
+        "{keyword} trabajos en España {recency}",
+        "{site_scope} {keyword} {recency}",
+        "{keyword} jobs in Spain posted {recency}"
+      ],
+      "nearby_remote_regions": ["Remote (EU time zone)", "Italy", "Latin America (CET overlap)"]
+    },
+    "france": {
+      "country_name": "France",
+      "aliases": ["FR", "France"],
+      "locale": "fr",
+      "default_writing_language": "fr",
+      "currency": "EUR",
+      "currency_symbol": "€",
+      "date_format": "DD/MM/YYYY",
+      "search_engines": ["Google Jobs"],
+      "site_scopes": ["site:linkedin.com/jobs", "site:fr.indeed.com", "site:hellowork.com", "site:apec.fr", "site:welcometothejungle.com"],
+      "local_portals": ["HelloWork", "APEC", "Welcome to the Jungle", "Indeed France", "LinkedIn Jobs"],
+      "query_templates": [
+        "{keyword} offres d'emploi en France {recency}",
+        "{site_scope} {keyword} {recency}",
+        "{keyword} jobs in France posted {recency}"
+      ],
+      "nearby_remote_regions": ["Belgium", "Switzerland", "Remote (EU time zone)"]
+    }
+  },
+  "fallback_rule": {
+    "about": "Used when target_country matches no entry above. Execute all three queries per keyword; default writing_language to the official primary language of the target country; use DD/MM/YYYY unless the portal shows otherwise.",
+    "queries": [
+      "{keyword} jobs in {target_country} posted {recency}",
+      "site:linkedin.com/jobs {keyword} {target_country}",
+      "{keyword} careers {target_country}"
+    ],
+    "writing_language_default": "official primary language of {target_country}",
+    "date_format_default": "DD/MM/YYYY"
+  }
+}

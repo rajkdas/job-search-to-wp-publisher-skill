@@ -1,0 +1,104 @@
+{
+  "locale": "it",
+  "language_name": "Italian",
+  "written_for_countries": [
+    "Italy"
+  ],
+  "date_format": "DD/MM/YYYY",
+  "date_format_example": "31/12/2026",
+  "long_date_example": "31 dicembre 2026",
+  "month_names": [
+    "gennaio",
+    "febbraio",
+    "marzo",
+    "aprile",
+    "maggio",
+    "giugno",
+    "luglio",
+    "agosto",
+    "settembre",
+    "ottobre",
+    "novembre",
+    "dicembre"
+  ],
+  "currency": "EUR",
+  "currency_symbol": "€",
+  "currency_format_example": "€ 1.500 – € 1.900 al mese",
+  "number_format": {
+    "thousand_separator": ".",
+    "decimal_separator": ",",
+    "example": "1.500"
+  },
+  "salary": {
+    "common_unit": "MONTH",
+    "unit_words": {
+      "HOUR": "all'ora",
+      "DAY": "al giorno",
+      "WEEK": "alla settimana",
+      "MONTH": "al mese",
+      "YEAR": "all'anno"
+    },
+    "format_example": "€ 1.500 – € 1.900 al mese",
+    "notes": "Monthly RAL (retribuzione annua lorda) or monthly net figures are both common; quote the unit exactly as the source states it. Symbol usually before the amount. Period as thousands separator. Keep the source currency; never convert."
+  },
+  "tone": {
+    "formality": "formal (Lei) or friendly (tu) for retail/hospitality roles",
+    "address_form": "'Lei' for corporate roles; 'tu' acceptable when the source itself addresses candidates informally. Follow the source register.",
+    "vocabulary_notes": "Use 'contratto a tempo indeterminato', 'CCNL', 'RAL', 'full time', 'part time'. Keep the source job title verbatim."
+  },
+  "common_job_terms": {
+    "role": "posizione",
+    "company": "azienda",
+    "location": "sede",
+    "salary": "retribuzione",
+    "requirements": "requisiti",
+    "responsibilities": "cosa farai / mansioni",
+    "benefits": "cosa offriamo",
+    "apply": "come candidarsi",
+    "expiry": "scadenza candidature",
+    "job_post": "annuncio di lavoro",
+    "not_stated": "non indicato nell'annuncio originale"
+  },
+  "box5_labels": {
+    "salary": "Salario",
+    "expiry": "Data di scadenza"
+  },
+  "not_specified_phrases": [
+    "Non indicato nell'annuncio originale"
+  ],
+  "hashtags_common": [
+    "#OfferteDiLavoro",
+    "#Lavoro",
+    "#Assunzioni",
+    "#Jobs"
+  ],
+  "social": {
+    "facebook_style": "Diretto e amichevole per i gruppi di lavoro. Esergini con ruolo + città + retribuzione. Punti elenco brevi. Un invito all'azione chiaro.",
+    "linkedin_style": "Professionale e concreto. Esergini con responsabilità e impatto. Requisiti specifici. Niente esagerazioni."
+  },
+  "cta_examples": {
+    "apply": "Candidati tramite il link ufficiale nell'articolo."
+  },
+  "visual_banner": {
+    "kicker_label": "OPPORTUNITÀ DI CARRIERA",
+    "offer_label": "OFFERTA DI LAVORO",
+    "footer_label": "ANALISI DEL RUOLO & REQUISITI"
+  },
+  "job_title_synonyms": {
+    "visual merchandiser": "vetrinista",
+    "window dresser": "vetrinista",
+    "vetrinista": "visual merchandiser",
+    "sales associate": "commessa",
+    "commessa": "addetto/a alle vendite",
+    "store manager": "responsabile di negozio",
+    "magazziniere": "addetto/a magazzino",
+    "contabile": "contabile amministrativo/a"
+  },
+  "theme": {
+    "bg1": "#0E1626",
+    "bg2": "#14532D",
+    "accent": "#22C55E",
+    "text": "#F8FAFC",
+    "muted": "#94A3B8"
+  }
+}

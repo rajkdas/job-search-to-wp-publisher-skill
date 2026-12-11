@@ -1,0 +1,103 @@
+{
+  "locale": "es",
+  "language_name": "Spanish",
+  "written_for_countries": [
+    "Spain"
+  ],
+  "date_format": "DD/MM/YYYY",
+  "date_format_example": "31/12/2026",
+  "long_date_example": "31 de diciembre de 2026",
+  "month_names": [
+    "enero",
+    "febrero",
+    "marzo",
+    "abril",
+    "mayo",
+    "junio",
+    "julio",
+    "agosto",
+    "septiembre",
+    "octubre",
+    "noviembre",
+    "diciembre"
+  ],
+  "currency": "EUR",
+  "currency_symbol": "€",
+  "currency_format_example": "1.800 € – 2.200 € al mes",
+  "number_format": {
+    "thousand_separator": ".",
+    "decimal_separator": ",",
+    "example": "1.800"
+  },
+  "salary": {
+    "common_unit": "YEAR",
+    "unit_words": {
+      "HOUR": "por hora",
+      "DAY": "al día",
+      "WEEK": "por semana",
+      "MONTH": "al mes",
+      "YEAR": "al año"
+    },
+    "format_example": "24.000 € – 28.000 € al año (12 pagas)",
+    "notes": "Annual bruto with '12 pagas' (or 14) is the standard convention; monthly figures common in hospitality. Keep the source unit and payment structure exactly. Keep the source currency; never convert."
+  },
+  "tone": {
+    "formality": "neutral-professional (tú/usted según el sector)",
+    "address_form": "'Tú' for startup and retail roles, 'usted' for corporate or public-sector roles. Follow the source register.",
+    "vocabulary_notes": "Use 'contrato indefinido', 'jornada completa', 'salario bruto anual'. Keep the source job title verbatim. Use 'inscríbete' for the apply call to action on portals."
+  },
+  "common_job_terms": {
+    "role": "puesto",
+    "company": "empresa",
+    "location": "ubicación",
+    "salary": "salario",
+    "requirements": "requisitos",
+    "responsibilities": "funciones",
+    "benefits": "qué ofrecemos",
+    "apply": "cómo inscribirse",
+    "expiry": "fecha límite",
+    "job_post": "oferta de empleo",
+    "not_stated": "no especificado en la oferta original"
+  },
+  "box5_labels": {
+    "salary": "Salario",
+    "expiry": "Fecha límite"
+  },
+  "not_specified_phrases": [
+    "No especificado en la oferta original"
+  ],
+  "hashtags_common": [
+    "#Empleo",
+    "#OfertasDeEmpleo",
+    "#Trabajo",
+    "#Jobs"
+  ],
+  "social": {
+    "facebook_style": "Directo y cercano para grupos de empleo. Empieza con puesto + ciudad + salario. Puntos breves. Una llamada a la acción clara.",
+    "linkedin_style": "Profesional y concreto. Empieza con responsabilidades e impacto. Requisitos específicos. Sin exageraciones."
+  },
+  "cta_examples": {
+    "apply": "Inscríbete a través del enlace oficial del artículo."
+  },
+  "visual_banner": {
+    "kicker_label": "OPORTUNIDAD LABORAL",
+    "offer_label": "OFERTA DE TRABAJO",
+    "footer_label": "ANÁLISIS DEL PUESTO & REQUISITOS"
+  },
+  "job_title_synonyms": {
+    "visual merchandiser": "escaparatista",
+    "window dresser": "escaparatista",
+    "dependiente": "empleado/a de tienda",
+    "sales associate": "dependiente/a",
+    "administrativo": "auxiliar administrativo",
+    "mozos de almacén": "operario/a de almacén",
+    "contable": "administrativo/a contable"
+  },
+  "theme": {
+    "bg1": "#1A102A",
+    "bg2": "#7C2D12",
+    "accent": "#F97316",
+    "text": "#F8FAFC",
+    "muted": "#A8A29E"
+  }
+}
